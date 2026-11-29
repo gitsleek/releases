@@ -14,6 +14,8 @@ body:
     id: os
     attributes:
       label: Operating system
+      description: Tick every system where you see it. On a Mac, Apple menu > About This Mac shows "Chip" for Apple silicon or "Processor" for Intel.
+      multiple: true
       options: [Windows, macOS (Apple silicon), macOS (Intel), Linux]
     validations:
       required: true
