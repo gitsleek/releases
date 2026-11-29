@@ -6,7 +6,7 @@ A smooth desktop Git client for Windows, macOS and Linux: commit graph, staging 
 
 **[Download](https://gitsleek.com/download/)** · [Website](https://gitsleek.com/) · [Release notes](https://github.com/gitsleek/releases/releases) · [Report a problem](https://github.com/gitsleek/releases/issues/new/choose) · [contact@gitsleek.com](mailto:contact@gitsleek.com)
 
-- Native C++ app with GPU-accelerated rendering, smooth even on Chromium-sized histories
+- Written in C++ and drawn on the GPU, so it stays smooth even on Chromium-sized histories
 - Commit graph with branches, tags, stashes, worktrees and pull requests
 - Stage by file, hunk or line; visual interactive rebase
 - Check a merge for conflicts before you start; resolve text, image and binary conflicts
